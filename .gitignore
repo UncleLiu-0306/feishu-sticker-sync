@@ -1,0 +1,21 @@
+# 个人数据与凭据 —— 严禁入库
+runtime/
+export/
+out/
+*.jsonl
+*.log
+
+# 抓包产物含登录 cookie，泄漏等于交出账号
+capture/
+sticker_api.jsonl
+feishu_all_writes.jsonl
+manifest.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统杂项
+.DS_Store
